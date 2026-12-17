@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "repository": "datbuildipa/storage-public",
+  "visibility": "public",
+  "updatedAt": "2026-12-17T05:40:40.481Z",
+  "files": [
+    {
+      "id": "70b4be2f-49dd-4342-8a1e-9fbe3e6da17b",
+      "originalName": "huong-dan-cong-khai.md",
+      "assetName": "huong-dan-cong-khai.md",
+      "size": 196,
+      "mimeType": "text/markdown",
+      "visibility": "public",
+      "repository": "datbuildipa/storage-public",
+      "releaseId": 485890706,
+      "releaseTag": "storage-2026-12-001",
+      "assetId": 894215084,
+      "publicDownloadUrl": "https://github.com/datbuildipa/storage-public/releases/download/storage-2026-12-001/huong-dan-cong-khai.md",
+      "apiAssetUrl": "https://api.github.com/repos/datbuildipa/storage-public/releases/assets/894215084",
+      "folderPath": "/ChiaSe",
+      "createdAt": "2026-12-17T05:40:40.479Z",
+      "updatedAt": "2026-12-17T05:40:40.479Z",
+      "isFavorite": false,
+      "checksum": "2f9c4f1738ca4866f57fc5740e2589027d458d21d252043a987bf00845f5753a",
+      "downloadCount": 0
+    }
+  ],
+  "folders": [
+    {
+      "id": "d3984c40-011b-49ab-bb89-72056f65ef0e",
+      "name": "ChiaSe",
+      "path": "/ChiaSe",
+      "parentPath": "/",
+      "repository": "datbuildipa/storage-public",
+      "visibility": "public",
+      "createdAt": "2026-12-17T05:40:40.479Z",
+      "updatedAt": "2026-12-17T05:40:40.479Z"
+    }
+  ],
+  "tombstones": []
+}
