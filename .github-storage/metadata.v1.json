@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repository": "datbuildipa/storage-public",
   "visibility": "public",
-  "updatedAt": "2026-12-17T05:40:40.481Z",
+  "updatedAt": "2026-12-17T05:40:57.507Z",
   "files": [
     {
       "id": "70b4be2f-49dd-4342-8a1e-9fbe3e6da17b",
@@ -23,6 +23,26 @@
       "isFavorite": false,
       "checksum": "2f9c4f1738ca4866f57fc5740e2589027d458d21d252043a987bf00845f5753a",
       "downloadCount": 0
+    },
+    {
+      "id": "e6b59e81-819a-4157-85ae-d28709e176d1",
+      "originalName": "du-lieu-batch-2.csv",
+      "assetName": "du-lieu-batch-2.csv",
+      "size": 49,
+      "mimeType": "text/csv",
+      "visibility": "public",
+      "repository": "datbuildipa/storage-public",
+      "releaseId": 485890706,
+      "releaseTag": "storage-2026-12-001",
+      "assetId": 894215872,
+      "publicDownloadUrl": "https://github.com/datbuildipa/storage-public/releases/download/storage-2026-12-001/du-lieu-batch-2.csv",
+      "apiAssetUrl": "https://api.github.com/repos/datbuildipa/storage-public/releases/assets/894215872",
+      "folderPath": "/DuAn2026/BaoCao",
+      "createdAt": "2026-12-17T05:40:57.222Z",
+      "updatedAt": "2026-12-17T05:40:57.222Z",
+      "isFavorite": false,
+      "checksum": "0e169fbf0105c2b6590d3c693fc10cd01ab6c2e299c0dcf6b2c3f66e83922c44",
+      "downloadCount": 0
     }
   ],
   "folders": [
@@ -35,6 +55,26 @@
       "visibility": "public",
       "createdAt": "2026-12-17T05:40:40.479Z",
       "updatedAt": "2026-12-17T05:40:40.479Z"
+    },
+    {
+      "id": "acfd09a8-cb2d-409b-8b48-8ffbe7a2bdf4",
+      "name": "DuAn2026",
+      "path": "/DuAn2026",
+      "parentPath": "/",
+      "repository": "datbuildipa/storage-public",
+      "visibility": "public",
+      "createdAt": "2026-12-17T05:40:57.222Z",
+      "updatedAt": "2026-12-17T05:40:57.222Z"
+    },
+    {
+      "id": "14c462d5-3aa1-404a-b2c6-0e57b15cb0b0",
+      "name": "BaoCao",
+      "path": "/DuAn2026/BaoCao",
+      "parentPath": "/DuAn2026",
+      "repository": "datbuildipa/storage-public",
+      "visibility": "public",
+      "createdAt": "2026-12-17T05:40:57.222Z",
+      "updatedAt": "2026-12-17T05:40:57.222Z"
     }
   ],
   "tombstones": []
