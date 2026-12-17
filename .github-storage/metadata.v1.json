@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repository": "datbuildipa/storage-public",
   "visibility": "public",
-  "updatedAt": "2026-12-17T05:42:20.355Z",
+  "updatedAt": "2026-12-17T05:43:06.713Z",
   "files": [
     {
       "id": "70b4be2f-49dd-4342-8a1e-9fbe3e6da17b",
@@ -42,6 +42,26 @@
       "updatedAt": "2026-12-17T05:42:08.487Z",
       "isFavorite": false,
       "checksum": "803326b3976c08fe66f27e8d3bc07e31798b35c08f21d6d44372784f95159eb1",
+      "downloadCount": 0
+    },
+    {
+      "id": "938de38c-5a6b-4431-b515-b407b6852fb6",
+      "originalName": "tai-lieu-rieng-tu.txt",
+      "assetName": "tai-lieu-rieng-tu.txt",
+      "size": 156,
+      "mimeType": "text/plain",
+      "visibility": "public",
+      "repository": "datbuildipa/storage-public",
+      "releaseId": 485890706,
+      "releaseTag": "storage-2026-12-001",
+      "assetId": 894222368,
+      "publicDownloadUrl": "https://github.com/datbuildipa/storage-public/releases/download/storage-2026-12-001/tai-lieu-rieng-tu.txt",
+      "apiAssetUrl": "https://api.github.com/repos/datbuildipa/storage-public/releases/assets/894222368",
+      "folderPath": "/TaiLieuMat",
+      "createdAt": "2026-12-17T05:40:17.647Z",
+      "updatedAt": "2026-12-17T05:43:06.712Z",
+      "isFavorite": false,
+      "checksum": "5763f84166f6734b175dfd76871a9d11a9329a1df5b763dcfadc72d95867b6cd",
       "downloadCount": 0
     }
   ],
