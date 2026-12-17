@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repository": "datbuildipa/storage-public",
   "visibility": "public",
-  "updatedAt": "2026-12-17T05:43:36.250Z",
+  "updatedAt": "2026-12-17T06:09:59.185Z",
   "files": [
     {
       "id": "70b4be2f-49dd-4342-8a1e-9fbe3e6da17b",
@@ -22,7 +22,7 @@
       "updatedAt": "2026-12-17T05:40:40.479Z",
       "isFavorite": false,
       "checksum": "2f9c4f1738ca4866f57fc5740e2589027d458d21d252043a987bf00845f5753a",
-      "downloadCount": 0
+      "downloadCount": 3
     },
     {
       "id": "3c9e7ca7-62f6-4fc3-bc1e-6cc3f932df59",
@@ -39,10 +39,17 @@
       "apiAssetUrl": "https://api.github.com/repos/datbuildipa/storage-public/releases/assets/894215873",
       "folderPath": "/DuAn2026/BaoCao",
       "createdAt": "2026-12-17T05:40:57.225Z",
-      "updatedAt": "2026-12-17T05:42:08.487Z",
+      "updatedAt": "2026-12-17T06:09:59.180Z",
       "isFavorite": false,
       "checksum": "803326b3976c08fe66f27e8d3bc07e31798b35c08f21d6d44372784f95159eb1",
-      "downloadCount": 0
+      "downloadCount": 2,
+      "shareInfo": {
+        "isShared": true,
+        "sharedAt": "2026-12-17T06:09:59.180Z",
+        "shortUrl": null,
+        "shortProvider": null,
+        "preferredLinkMode": "landing"
+      }
     }
   ],
   "folders": [
