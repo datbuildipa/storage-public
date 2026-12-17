@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "repository": "datbuildipa/storage-public",
   "visibility": "public",
-  "updatedAt": "2026-12-17T05:40:57.507Z",
+  "updatedAt": "2026-12-17T05:40:58.858Z",
   "files": [
     {
       "id": "70b4be2f-49dd-4342-8a1e-9fbe3e6da17b",
@@ -42,6 +42,26 @@
       "updatedAt": "2026-12-17T05:40:57.222Z",
       "isFavorite": false,
       "checksum": "0e169fbf0105c2b6590d3c693fc10cd01ab6c2e299c0dcf6b2c3f66e83922c44",
+      "downloadCount": 0
+    },
+    {
+      "id": "3c9e7ca7-62f6-4fc3-bc1e-6cc3f932df59",
+      "originalName": "du-lieu-batch-1.json",
+      "assetName": "du-lieu-batch-1.json",
+      "size": 59,
+      "mimeType": "application/json",
+      "visibility": "public",
+      "repository": "datbuildipa/storage-public",
+      "releaseId": 485890706,
+      "releaseTag": "storage-2026-12-001",
+      "assetId": 894215873,
+      "publicDownloadUrl": "https://github.com/datbuildipa/storage-public/releases/download/storage-2026-12-001/du-lieu-batch-1.json",
+      "apiAssetUrl": "https://api.github.com/repos/datbuildipa/storage-public/releases/assets/894215873",
+      "folderPath": "/DuAn2026/BaoCao",
+      "createdAt": "2026-12-17T05:40:57.225Z",
+      "updatedAt": "2026-12-17T05:40:57.225Z",
+      "isFavorite": false,
+      "checksum": "803326b3976c08fe66f27e8d3bc07e31798b35c08f21d6d44372784f95159eb1",
       "downloadCount": 0
     }
   ],
